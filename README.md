@@ -2,6 +2,8 @@
 ## Predicting traits and disorders using neural patterns during gaming
 Using an EEG dataset fetched from OpenNeuro (Markiewicz et al., 2021), we created an interactive paper as a jupyter notebook, which investigates whether Barrat Impulsivity Scale (BIS-11), Difficulty in Emotional Regulation Scale (DERS) and Internet Gaming Disorder (IGD20) can be predicted as being high or low using neurophysiological markers. The dataset used in this study contained 64 channel EEG recordings of 23 participants collected while they played six matches of Honour of Kings during which kill, death, game victory and game loss events were marked. Along with these recordings came eyes open and eyes closed EEG resting states for each participant, as well as their demographic information and scores related to gaming addiction, impulsivity, and emotional regulation (the aforementioned questionaires) (Li et al., 2025).
 
+Dataset can be found at: https://openneuro.org/datasets/ds005520/versions/1.0.1
+
 The Notebook contains the full preprocessing pipeline of EEG recordings, the feature extraction process, the machine/deep learning pipelines and SHAP values for explainability.
 
 ## References
